@@ -27,6 +27,7 @@
   --line: #e9e6de;
   --line-2: #d6d2c8;
   --paper: #f5f3ed;
+  --page-soft: #fdfdfc;
   --paper-warm: #fbfaf6;
   --white: #ffffff;
   --radius: 0px;
@@ -1211,6 +1212,10 @@ main:not(.page-inicio) .page-head + .section, main:not(.page-inicio) .page-head 
 .news-band.is-teaser .nb-list > :nth-child(n+3) { display: none; }
 .news-band.is-teaser .events-mini li:nth-child(n+4) { display: none; }
 .notices-strip.is-full .strip-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 16px; }
+
+/* FUNDOS — cinza claro da referência (--page-soft #fdfdfc) nas áreas grandes; #f5f3ed só em elementos pequenos */
+body:has(main:not(.page-inicio)) { background: var(--page-soft); }
+.page-head, .news-band::after, .indicators, .services, .events, .live-info, .ef-preview { background: var(--page-soft); }
 </style>
 </head>
 <body>

@@ -1213,7 +1213,7 @@ main:not(.page-inicio) .page-head + .section, main:not(.page-inicio) .page-head 
 .news-band.is-teaser .panel-foot { display: none; }
 .news-band.is-teaser .panel-head { align-items: flex-start; }
 .news-band.is-teaser .panel-head > .more-link { flex: none; margin-top: -10px; }
-.news-band.is-teaser .events-mini li:nth-child(n+4) { display: none; }
+.news-band.is-teaser .events-mini li:nth-child(n+5) { display: none; }
 .notices-strip.is-full .strip-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 16px; }
 
 /* FUNDOS — cinza claro da referência (--page-soft #fdfdfc) nas áreas grandes; #f5f3ed só em elementos pequenos */
@@ -1240,7 +1240,15 @@ body:has(main:not(.page-inicio)) { background: var(--page-soft); }
 .news-band.is-teaser .nb-lead { min-height: 0; }
 .news-band.is-teaser .events-mini { position: relative; }
 .news-band.is-teaser .events-mini > .more-link { position: absolute; top: 22px; right: 32px; margin: 0; }
-.news-band.is-teaser .events-mini li:nth-child(3) button { border-bottom: 0; }
+.news-band.is-teaser .events-mini li:nth-child(4) button { border-bottom: 0; }
+
+/* AGENDA (home) — 4 eventos distribuídos até à base, alinhados com a foto da notícia principal */
+.news-band.is-teaser .events-mini ul { flex: 1; }
+.news-band.is-teaser .events-mini li { flex: 1 1 auto; display: flex; }
+.news-band.is-teaser .events-mini li:nth-child(4) { flex-grow: 0.5; }
+.news-band.is-teaser .events-mini li button { flex: 1; align-content: center; }
+.news-band.is-teaser .events-mini li:nth-child(4) button { align-content: end; padding-bottom: 0; }
+.news-band.is-teaser .nb-list > :nth-child(3) { padding-bottom: 0; }
 </style>
 </head>
 <body>

@@ -1227,6 +1227,10 @@ body:has(main:not(.page-inicio)) { background: var(--page-soft); }
 /* MENU — seta centrada no quadrado amarelo */
 .mega-link .arrow-sq { display: inline-grid; flex-direction: row; place-items: center; }
 .mega-link .arrow-sq svg { display: block; }
+
+/* NOTÍCIAS — imagem de fundo ocupa toda a faixa */
+.news-band-bg { inset: 0 !important; height: auto !important; }
+.news-band::after { display: none; }
 </style>
 </head>
 <body>
